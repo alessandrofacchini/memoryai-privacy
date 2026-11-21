@@ -1,7 +1,7 @@
 # Privacy Policy for MemoryAI
 
 **Effective Date: 2026-03-10**
-**Last Updated: 2026-11-20**
+**Last Updated: 2026-11-21**
 
 Thank you for using MemoryAI! This Privacy Policy explains how we handle your information when you use our mobile application. Your privacy is our top priority, and we are committed to protecting it. This policy is compliant with the General Data Protection Regulation (GDPR) and applicable Italian data protection laws.
 
@@ -59,6 +59,8 @@ We also use **Sentry** for crash and error diagnostics. Sentry is used only to h
 **Reporting a reply (from version 1.0.73).** Under every AI reply there is a flag with which you can report to us a reply that is offensive, dangerous or wrong. A report leaves the phone only when you send it, and it travels through Sentry: it holds the reason you choose, the note you may write, the name of the AI model that gave the reply (never that of a model on your own computer), whether Kid Mode was on, and the technical metadata of an error report (the phone's model, the operating system's version, the app's version and sanitised technical context). It does **not** hold the reply's text, your question or the chat. Through TelemetryDeck we also count that a report was sent, with its reason and the model's name.
 
 **Check for important updates (Android, from version 1.0.73).** When Google Play has an update for your phone, the app reads from our site (hosted on GitHub Pages, GitHub, Inc., United States) a file with a single number: the lowest version of the app we mean to keep in use. The request holds nothing about you or your device; as with any web page, the service that hosts the site sees the IP address it comes from. If your version is older than that number, the app asks you to update through Google Play before you go on.
+
+**Check for a newer version (iPhone).** When it opens, the iPhone version asks Apple's App Store which is the latest version of the app, to tell you when an update is there. The request holds the app's identifier, a country code and a language code, and nothing about you; as with any request, Apple sees the IP address it comes from.
 
 On **Android versions before 1.0.55 only**, if you accepted the earlier in-app "Privacy & Notifications" prompt, we also use **Google Analytics for Firebase**, provided by Google. Those versions switch collection off when the app starts and switch it on only if you have accepted. Once you accept, the app turns collection on and, through Google Consent Mode, tells Google that you have granted consent for analytics storage, ad storage, ad user data and ad personalization (the signals analytics_storage, ad_storage, ad_user_data and ad_personalization). The app records two events — that you completed onboarding, and that you sent a message (only the first message of each session, never its content) — and the app language, in addition to the app events that Firebase records automatically. We use this data to measure the effectiveness of our advertising campaigns on Google Ads (conversion tracking). **Version 1.0.55 and later do not contain Google Analytics for Firebase** and do not use the advertising ID: updating the app ends this collection. Google Analytics for Firebase is not used on iOS. See Sections 5, 7, 8 and 9 for details.
 
